@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# DOMÍNIO PENDENTE: substitua SEU-DOMINIO.pages.dev pelo domínio final (ver README).
+Sitemap: https://SEU-DOMINIO.pages.dev/sitemap.xml
